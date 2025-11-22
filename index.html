@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV Reki Muhamad Akbar</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <nav class="navbar" role="navigation" aria-label="Primary">
+      <div class="brand">Reki Muhamad Akbar</div>
+      <ul class="nav-links">
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#hobby">Hobi</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <figure class="profile">
+        <img src="foto.jpg" alt="Foto Reki Muhamad Akbar" class="profile-img">
+        <figcaption>
+          <h1>Reki Muhamad Akbar</h1>
+          <p class="meta">NIM: <span class="muted">F3401241082</span> • Bogor, Indonesia</p>
+          <p class="meta small">+62 857-1166-5532 • <a href="mailto:rekimuhamadakbar@gmail.com">rekimuhamadakbar@gmail.com</a></p>
+          <div class="cta">
+            <!-- local path to uploaded PDF as requested -->
+            <a class="btn primary" href="CV Reki Muhamad Akbar.pdf" download aria-label="Download CV PDF">Download CV (PDF)</a>
+            <a class="btn outline" href="#contact" aria-label="Lihat Kontak">Hubungi</a>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- About / Summary -->
+    <section id="about" class="card container">
+      <h2>Tentang Saya</h2>
+      <p>
+        A motivated and adaptable undergraduate student at IPB University majoring in Agroindustrial Engineering.
+        Demonstrates a proactive learning attitude, strong teamwork skills, and the ability to adapt quickly to new
+        challenges. Passionate about continuous self-improvement and applying academic knowledge to real-world situations.
+      </p>
+    </section>
+
+    <!-- Hobbies & video -->
+    <section id="hobby" class="card container">
+      <h2>Hobi & Minat</h2>
+      <div class="split">
+        <div class="text">
+          <p>
+            Saya tertarik pada musik (gitar) dan pembuatan konten video. Dalam kegiatan organisasi, saya aktif mengelola
+            divisi musik dan produksi acara. Selain itu saya juga mempelajari hardware komputer, networking, dan keamanan.
+          </p>
+          <ul>
+            <li>Musik: gitar solo dan pengelolaan acara musik kampus</li>
+            <li>Video: editing & produksi konten singkat</li>
+            <li>Teknis: perakitan PC, jaringan, keamanan dasar</li>
+          </ul>
+        </div>
+
+        <div class="media">
+          <!-- autoplay muted playsinline agar otomatis di mobile; controls tetap tersedia -->
+          <video class="hobby-video" src="hobi.mp4" autoplay muted playsinline loop preload="auto" controls
+                 aria-label="Video hobi Reki (autoplay)">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience (ringkasan) -->
+    <section id="experience" class="card container">
+      <h2>Pengalaman Kerja & Organisasi</h2>
+
+      <article class="item">
+        <h3>PT Multicom Persada International (MUGEN)</h3>
+        <p class="muted">Nov 2022 – Feb 2023 — Internship (Tangerang)</p>
+        <ul>
+          <li>Assembling & testing custom-built PCs dan perangkat IT.</li>
+          <li>Maintaining hardware inventory dan persiapan pengiriman.</li>
+          <li>Mendukung instalasi konfigurasi jaringan dan sistem keamanan.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <h3>Music Agriculture X-Pression</h3>
+        <p class="muted">Nov 2024 – Present — Staff Music Division</p>
+        <p>Mengelola kegiatan musik, produksi acara, dan logistik teknis.</p>
+      </article>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="card container">
+      <h2>Pendidikan</h2>
+      <div class="edu-grid">
+        <div class="edu">
+          <h4>IPB University</h4>
+          <p class="muted">Jul 2024 – Sekarang</p>
+          <p>Undergraduate — Agroindustrial Engineering</p>
+        </div>
+        <div class="edu">
+          <h4>SMK Negeri 4 Kota Bogor</h4>
+          <p class="muted">Jul 2021 – Jul 2024</p>
+          <p>Vocational — Computer and Network Engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & achievements -->
+    <aside id="skills" class="card container">
+      <h2>Keahlian & Pencapaian</h2>
+      <div class="badges">
+        <div>
+          <strong>Hard Skills</strong>
+          <ul>
+            <li>Computer Hardware & Assembly</li>
+            <li>Networking & Network Security</li>
+            <li>Server Administration</li>
+          </ul>
+        </div>
+
+        <div>
+          <strong>Soft Skills & Sertifikat</strong>
+          <ul>
+            <li>Problem Solving, Time Management</li>
+            <li>TOEIC: 855 (2022)</li>
+            <li>Skilvul Samsung Innovation Campus Batch 3 (2022)</li>
+          </ul>
+        </div>
+
+        <div>
+          <strong>Pencapaian</strong>
+          <ul>
+            <li>1st — MLBB Competition PORSENI (2025)</li>
+            <li>1st — FLS2N Solo Guitar Kota Bogor (2022)</li>
+            <li>1st — LKS Cyber Security Kota Bogor (2022)</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Contact & socials -->
+    <section id="contact" class="card container">
+      <h2>Kontak & Media Sosial</h2>
+      <p>
+        Telepon: <strong>+62 857-1166-5532</strong><br>
+        Email: <a href="mailto:rekimuhamadakbar@gmail.com">rekimuhamadakbar@gmail.com</a><br>
+        Alamat: Jalan Raden Saleh Danasasmita, Bogor, Indonesia
+      </p>
+
+      <div class="socials">
+        <a class="social" href="https://www.linkedin.com/in/reki-muhamad-akbar-18a572323?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="social" href="https://www.instagram.com/rekimuhamad_?igsh=MWhrZmdmcDY3cG1wNA==" target="_blank" rel="noopener">Instagram</a>
+        <a class="social" href="https://github.com/Rekimuhamad" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container small">
+      <p>© 2025 Reki Muhamad Akbar</p>
+    </div>
+  </footer>
+
+</body>
+</html>
